@@ -86,7 +86,6 @@ hr {
 span {
     font-weight: bold;
     color : var(--Stone900) ; 
-    font-family : sans-serif;
 }
 
 .instruction {
