@@ -20,7 +20,7 @@ This is a solution to the [https://www.frontendmentor.io/solutions/recipe-page-l
 
 ### Screenshot
 
-![./preview.jpeg](./preview.jpg)
+[recipe-page-main/recipe-page-main/preview.jpg]
 
 ### Links
 
@@ -81,3 +81,6 @@ the flex box the grid and the html symantic in order to write a clean code
 - Website - [https://github.com/moussaoui1228]
 - Frontend Mentor - [https://www.frontendmentor.io/profile/moussaoui1228]
 
+
+
+[def]: ./preview.jpg
