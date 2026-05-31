@@ -1,0 +1,28 @@
+ 1- the pseudo element ::marker 
+in order to style the numbers and bullets points in the list 
+
+li::marker {
+  /* Try setting the color and weight here! */
+}
+
+
+2- margin :auto to center the spread the margin equally 
+
+3- tr:last-child : to style only the last element 
+
+4- i said to css that the border of the cells (td) of the last child of the rows (tr) is none 
+
+ tr:last-child td {
+    border : none ;
+}
+
+5-in the li 
+to put the bullet point inside just do 
+li {
+    list-style-position : inside; 
+}
+
+
+and if you let it outside (by default) you can 
+control the bullet and the writing with marging
+and the writing only with padding
