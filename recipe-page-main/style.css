@@ -16,13 +16,14 @@
 --Rose800: hsl(332, 51%, 32%) ;
 --Rose50: hsl(330, 100%, 98%) ;
 }
+
+
 body {
 background-color : var(--Stone100) ;
 display : flex ;
 flex-direction : column ;
 align-items:center ;
-
-
+color : var(--Stone900);
 }
 
 main { 
@@ -99,16 +100,38 @@ span {
     color : var(--Brown800) ;
 }
 
+
+
 .nutrition {
-border : red solid 2px ;
 padding : 20px ;
+}
+
+.nutrition p {
+    padding-bottom: 20px;
 }
 
 .nutrition h2 {
     color : var(--Brown800) ;
     padding-left: 20px;
-    padding-bottom: 10px;
+    padding-bottom: 20px;
 }
+
+
+
+.nutrition table,td{
+    width: 550px;
+    padding: 15px 20px;
+    border-bottom : var(--Stone150) solid 1px ;
+    border-collapse: collapse;
+}
+
+td:last-child {
+    color : var(--Brown800);
+
+}
+
+
+
 
 
 
