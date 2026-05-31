@@ -19,6 +19,7 @@
 
 
 body {
+font-family: "outfit";
 background-color : var(--Stone100) ;
 display : flex ;
 flex-direction : column ;
@@ -27,11 +28,12 @@ color : var(--Stone900);
 }
 
 main { 
-    margin : auto  ;
+    margin : auto  ; /*so it will be in the middle */
     margin-top:100px ;
     margin-bottom: 100px;
     font-size : 16px ;
-    width : 600px ;
+    max-width : 600px ;
+    width : 100% ;
     background-color : var(--White) ;
     border-radius : 15px ;
     position : center ;
@@ -44,9 +46,6 @@ img {
     border-radius : 15px 15px 15px 15px  ;
 }
 
-ul , ol  {
-    list-style-position : inside ;
-}
 
 .head {
     margin-left : 27px ;
@@ -54,6 +53,11 @@ ul , ol  {
 }
 .head h1 {
     padding-bottom: 20px;
+}
+
+h1,h2 {
+font-family: "Young Serif";
+font-weight: 500;
 }
 
 .preparation {
@@ -91,7 +95,7 @@ span {
 
 .instruction {
     line-height: 30px;
-    padding : 20px ;
+    padding : 30px ;
 
 }
 
@@ -117,20 +121,42 @@ padding : 20px ;
 }
 
 
-
-.nutrition table,td{
-    width: 550px;
+.nutrition table{
+    width: 100%;
     padding: 15px 20px;
-    border-bottom : var(--Stone150) solid 1px ;
     border-collapse: collapse;
+}
+
+td{
+    border-bottom:var(--Stone150) solid 2px ;
+    padding : 15px 25px;
 }
 
 td:last-child {
     color : var(--Brown800);
+    font-weight: 700;
 
 }
 
+li::marker {
+    color : var(--Brown800) ;
+    font-weight: bold;
+}
 
+
+.preparation li::marker {
+    color : var(--Rose800) ;
+}
+
+
+tr:last-child td {
+    border : none ;
+}
+
+li {
+    margin-left: 30px ;
+    padding-left: 10px;
+}
 
 
 
