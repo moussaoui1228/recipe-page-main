@@ -20,7 +20,7 @@ This is a solution to the [https://www.frontendmentor.io/solutions/recipe-page-l
 
 ### Screenshot
 
-[recipe-page-main/recipe-page-main/preview.jpg]
+![./preview.jpg] (recipe-page-main/recipe-page-main/preview.jpg)
 
 ### Links
 
